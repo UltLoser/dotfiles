@@ -1,0 +1,3 @@
+[templates.mango-colors]
+input_path = "~/.config/noctalia/templates/colors.txt"
+output_path = "~/.config/noctalia/generated-colors.txt"
