@@ -1,6 +1,6 @@
-# Ultimate Arch + mangoWC Rice/Setup
+# Ultimate Arch + mangoWC 
 
-Black and Gold themed Arch mangowc rice.
+noctalia Arch mangowc rice.
 
 -WM: MangoWC (mangowc name on AUR)
 -Bar: idk its noctalia
