@@ -1,0 +1,33 @@
+# secrets and junk, never commit these
+*.key
+*.pem
+id_*
+*.token
+.env
+*credentials*
+*secret*
+*.log
+cache/
+Cache/
+node_modules/
+*.backup*
+*.bak
+# downloaded / re-installable stuff
+config/.config/spicetify/store/
+config/.config/dms/plugins/.repos/
+/config/.config/dms/plugins/sisyphus/
+/config/.config/dms/plugins/mediaPlayer/
+/config/.config/dms/plugins/.repos/f61334b18b68859a/
+/config/.config/dms/plugins/.repos/9c4af04f163b7baa/
+/config/.config/dms/plugins/pureLyrics/
+/config/.config/dms/plugins/githubHeatmapPlus/
+/config/.config/dms/plugins/warpToggle/
+/config/.config/dms/plugins/wallpaperCarousel/
+/config/.config/dms/plugins/dmsProfiles/
+/config/.config/dms/plugins/modernClock/
+/config/.config/dms/plugins/audioFx/
+/config/.config/dms/plugins/depthscape/
+/config/.config/dms/plugins/calculator/
+# spicetify: keep only the main config, the rest is runtime/reinstallable
+config/.config/spicetify/*
+!config/.config/spicetify/config-xpui.ini

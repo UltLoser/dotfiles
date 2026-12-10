@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Lunar Client
+Exec=/opt/lunarclient/lunarclient.AppImage --hidden
+TryExec=/opt/lunarclient/lunarclient.AppImage
+Terminal=false
+Type=Application
+Icon=/home/ultimateLoser/.local/share/icons/hicolor/512x512/apps/lunarclient.png
+StartupWMClass=lunarclient
+X-AppImage-Version=3.8.4-ow
+Comment=Electron launcher for Lunar Client
+MimeType=application/x-lcpack;application/x-dawnpack;application/x-modrinth-modpack+zip;x-scheme-handler/lunarclient;
+Categories=Game;

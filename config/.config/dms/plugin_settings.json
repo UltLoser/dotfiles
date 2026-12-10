@@ -1,0 +1,96 @@
+{
+  "lyricsOnPanel": {
+    "enabled": false,
+    "playerMode": "spotify",
+    "hideItemWhenNoControlChecked": true,
+    "openOrpheusInstallation": "native"
+  },
+  "musicLyrics": {
+    "enabled": true
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "="
+  },
+  "wallpaperCarousel": {
+    "enabled": false
+  },
+  "dankKDEConnect": {
+    "enabled": true
+  },
+  "githubHeatmapPlus": {
+    "enabled": true,
+    "username": "UltLoser",
+    "refreshInterval": 300,
+    "showNotifications": true,
+    "followThemeColor": false,
+    "pillShowSingleDay": false,
+    "pillSquareSize": 10,
+    "pillSpacing": 3,
+    "showDisplayName": true,
+    "desktopBackgroundOpacity": 70,
+    "desktopSquareSize": 11,
+    "desktopSquareSpacing": 3
+  },
+  "depthscape": {
+    "enabled": true,
+    "spatialEnabled_DVI-D-1": false,
+    "lastOutputs": {
+      "DVI-D-1": {
+        "wallpaper": "/home/ultimateLoser/İndirilenler/Screenshot_20261109_212231_Photos.jpg",
+        "parametersKey": "d2m1s5:small:0.3000:0.0800:spatial=0",
+        "maskPath": "/home/ultimateLoser/.config/dms/plugins/depthscape/.data/cache/masks/1a2063b3fb20f250f64dd903430caa0f151ab2a56ab0bb39dab9ddb29cc74208-c1920-afb6a5c28f3b6bf1-d2-i518-m1-t0.3000-f0.0800.png",
+        "bbox": [
+          0,
+          0,
+          885,
+          1919
+        ],
+        "width": 886,
+        "height": 1920,
+        "palettePath": "/home/ultimateLoser/.config/dms/plugins/depthscape/.data/cache/palettes/1a2063b3fb20f250f64dd903430caa0f151ab2a56ab0bb39dab9ddb29cc74208-p2.json",
+        "spatialBackgroundPath": "",
+        "spatialForegroundPath": "",
+        "spatialDepthPath": "",
+        "spatialMattePath": "",
+        "spatialInfluencePath": "",
+        "spatialWarning": ""
+      }
+    }
+  },
+  "mediaDownloader": {
+    "enabled": true
+  },
+  "audioFx": {
+    "enabled": true,
+    "form": "waveFilled",
+    "bgOpacity": 0
+  },
+  "activateLinux": {
+    "enabled": true
+  },
+  "mediaPlayer": {
+    "enabled": true
+  },
+  "sisyphus": {
+    "enabled": true
+  },
+  "pureLyrics": {
+    "enabled": false
+  },
+  "warpToggle": {
+    "enabled": true
+  },
+  "dmsProfiles": {
+    "enabled": true
+  },
+  "typingSounds": {
+    "enabled": true,
+    "mouseEnabled": true,
+    "selectedPackPath": "/home/ultimateLoser/.config/dms/plugins/typingSounds/soundpacks/eg-oreo",
+    "volume": 200
+  },
+  "ambientSound": {
+    "enabled": false
+  }
+}
